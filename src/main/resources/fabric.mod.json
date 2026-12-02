@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "blockdeletionmod",
+  "version": "1.0.0",
+  "name": "blockdeletionmod",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.blockdeletionmod.BlockDeletionMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
